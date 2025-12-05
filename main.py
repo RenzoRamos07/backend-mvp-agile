@@ -19,7 +19,7 @@ app = FastAPI(title="Medical Results Chatbot API")
 
 # 👇 ajusta según dónde estés sirviendo el frontend
 origins = [
-    "${FRONTEND}",
+    FRONTEND,
     # "https://tu-frontend.com",
 ]
 
